@@ -1,0 +1,31 @@
+id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness,activity
+1,Levitating,Dua Lipa,pop,happy,0.82,103,0.92,0.82,0.04,party
+2,As It Was,Harry Styles,pop,moody,0.73,174,0.63,0.73,0.02,commute
+3,Blinding Lights,The Weeknd,pop,energetic,0.88,171,0.75,0.64,0.0,workout
+4,golden hour,JVKE,pop,happy,0.70,96,0.94,0.68,0.12,chill
+5,Mr. Brightside,The Killers,rock,intense,0.92,148,0.78,0.72,0.01,workout
+6,Seven Nation Army,The White Stripes,rock,intense,0.86,123,0.44,0.65,0.0,workout
+7,Do I Wanna Know?,Arctic Monkeys,rock,moody,0.68,85,0.44,0.66,0.02,commute
+8,Rainy Day Vibes,Lofi Beats,lofi,chill,0.30,75,0.58,0.62,0.75,study
+9,Late Night Study,Chillhop Music,lofi,focused,0.28,80,0.45,0.55,0.80,study
+10,Coffee Shop Loop,Lofi Girl,lofi,relaxed,0.25,72,0.52,0.58,0.82,relax
+11,Nostalgia Waves,Lofi Beats,lofi,moody,0.32,78,0.40,0.50,0.78,chill
+12,Take Five,Dave Brubeck,jazz,relaxed,0.35,170,0.65,0.58,0.45,relax
+13,Autumn Leaves,Miles Davis,jazz,moody,0.28,120,0.35,0.45,0.60,chill
+14,So What,Miles Davis,jazz,focused,0.40,136,0.50,0.52,0.55,study
+15,Levels,Avicii,edm,energetic,0.95,126,0.88,0.90,0.0,party
+16,Titanium,David Guetta,edm,intense,0.90,126,0.70,0.78,0.0,workout
+17,Animals,Martin Garrix,edm,energetic,0.96,128,0.65,0.88,0.0,party
+18,HUMBLE.,Kendrick Lamar,hip-hop,intense,0.87,150,0.42,0.74,0.04,workout
+19,God's Plan,Drake,hip-hop,chill,0.68,77,0.85,0.78,0.07,chill
+20,Sicko Mode,Travis Scott,hip-hop,energetic,0.90,155,0.63,0.84,0.02,party
+21,Electric Feel,MGMT,indie,happy,0.75,107,0.80,0.78,0.02,party
+22,1901,Phoenix,indie,happy,0.80,120,0.82,0.76,0.01,commute
+23,Dog Days Are Over,Florence + The Machine,indie,energetic,0.85,153,0.72,0.68,0.02,workout
+24,Weightless,Marconi Union,ambient,relaxed,0.15,60,0.28,0.30,0.85,relax
+25,An Ending,Brian Eno,ambient,relaxed,0.18,68,0.32,0.28,0.90,relax
+26,Midnight City,M83,synthwave,moody,0.72,105,0.70,0.65,0.01,commute
+27,Retrograde,James Blake,synthwave,moody,0.55,90,0.45,0.55,0.15,chill
+28,Fast Car,Tracy Chapman,acoustic,sad,0.55,114,0.65,0.62,0.80,commute
+29,Blackbird,The Beatles,acoustic,relaxed,0.30,96,0.70,0.45,0.92,relax
+30,The Night We Met,Lord Huron,acoustic,sad,0.40,96,0.40,0.50,0.75,chill
