@@ -178,5 +178,9 @@ The biggest limitation I noticed is that 30 songs is not nearly enough. Real rec
 This project also made me think about who gets represented in data. Every song I added to the CSV reflects my own exposure to music — mostly mainstream Western pop, rock, and EDM. A user who primarily listens to Afrobeats, Bollywood, or traditional folk music would find this system nearly useless. That gap is a real fairness problem in deployed recommenders, not just a limitation of a classroom project.
 
 ---
+Loom Video Link:
+
+https://www.loom.com/share/d5392168bb61436aa1fe0314bf97d7c0
+
 
 *Built by Matt · AI110 · SuperSickMusicFinder9000*
